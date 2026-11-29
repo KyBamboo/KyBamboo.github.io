@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KyBamboo — things I build</title>
+<meta name="description" content="Single-file browser games and training tools, tiny native software, and RF/hardware projects.">
+<style>
+  :root{
+    --bg:#f4f7fb; --bg2:#eef2f8; --surface:#ffffff; --line:#e2e8f2;
+    --text:#0c1b2e; --muted:#5a6a80; --amber:#c9860f; --blue:#2e7dd1;
+    --radius:16px; --maxw:1100px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b1a2c; --bg2:#0e2036; --surface:#132a45; --line:#22405f;
+           --text:#e8eef6; --muted:#9db0c6; --amber:#f5b841; --blue:#4a9de0; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:linear-gradient(180deg,var(--bg),var(--bg2) 60%,var(--bg));
+    color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px}
+
+  /* ---- hero ---- */
+  header{padding:64px 0 20px}
+  .brand{display:flex; align-items:center; gap:14px}
+  .peak{width:46px; height:46px; flex:0 0 auto; color:var(--amber)}
+  .word{font-size:30px; font-weight:800; letter-spacing:.01em}
+  .word b{color:var(--amber); font-weight:800}
+  h1{font-size:clamp(30px,5vw,52px); line-height:1.08; font-weight:800; margin:26px 0 10px; letter-spacing:-.02em}
+  h1 span{color:var(--amber)}
+  .lede{font-size:clamp(16px,2.2vw,20px); color:var(--muted); max-width:62ch; margin:0}
+  nav{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+  nav a{font-size:13.5px; font-weight:600; text-decoration:none; color:var(--muted);
+        border:1px solid var(--line); background:var(--surface); padding:6px 12px; border-radius:999px}
+  nav a:hover{color:var(--amber); border-color:var(--amber)}
+
+  /* ---- sections ---- */
+  section{padding:30px 0}
+  .sec-h{display:flex; align-items:baseline; gap:12px; margin:6px 0 8px}
+  .sec-h h2{font-size:14px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); font-weight:700; margin:0}
+  .sec-h .rule{flex:1; height:1px; background:var(--line)}
+  .sec-note{color:var(--muted); font-size:14.5px; margin:0 0 18px; max-width:75ch}
+  .sec-h + .grid{margin-top:18px}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px}
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px; display:flex; flex-direction:column; gap:10px;
+    transition:transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  .card:hover{transform:translateY(-3px); border-color:var(--amber); box-shadow:0 10px 30px rgba(0,0,0,.14)}
+  .card h3{margin:0; font-size:19px; font-weight:700}
+  .card p{margin:0; color:var(--muted); font-size:14.5px; flex:1}
+
+  /* cards with a screenshot on top */
+  .card.media{padding:0; overflow:hidden}
+  .card.media .shot{display:block; aspect-ratio:16/10; overflow:hidden; border-bottom:1px solid var(--line); background:var(--bg2)}
+  .card.media .shot img{display:block; width:100%; height:100%; object-fit:cover; transition:transform .3s ease}
+  .card.media:hover .shot img{transform:scale(1.03)}
+  .card.media .body{padding:16px 20px 20px; display:flex; flex-direction:column; gap:10px; flex:1}
+
+  .chips{display:flex; flex-wrap:wrap; gap:7px; margin-top:2px}
+  .chip{font-size:11.5px; font-weight:600; letter-spacing:.02em; color:var(--blue);
+        background:color-mix(in srgb, var(--blue) 14%, transparent); padding:4px 9px; border-radius:8px}
+  .links{display:flex; flex-wrap:wrap; gap:16px; margin-top:4px}
+  .links a{font-size:13.5px; font-weight:600; color:var(--amber); text-decoration:none; border-bottom:1px solid transparent}
+  .links a:hover{border-bottom-color:var(--amber)}
+  .links a.go{font-weight:700}
+
+  footer{border-top:1px solid var(--line); margin-top:34px; padding:28px 0 60px; color:var(--muted); font-size:14px}
+  footer .row{display:flex; flex-wrap:wrap; gap:8px 22px; align-items:center; justify-content:space-between}
+  footer .right{display:flex; gap:18px}
+  footer a{color:var(--amber); text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <!-- bamboo mark -->
+      <svg class="peak" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <!-- segmented cane -->
+        <rect x="15.5" y="8" width="9" height="36" rx="4.5" stroke="currentColor" stroke-width="3"/>
+        <line x1="15.5" y1="20" x2="24.5" y2="20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <line x1="15.5" y1="32" x2="24.5" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <!-- leaves -->
+        <ellipse cx="33" cy="12" rx="9" ry="3" fill="currentColor" transform="rotate(-33 33 12)"/>
+        <ellipse cx="32" cy="19.5" rx="7" ry="2.6" fill="currentColor" transform="rotate(-10 32 19.5)"/>
+      </svg>
+      <div class="word">Ky<b>B</b>amboo</div>
+    </div>
+
+    <h1>Small, fast, <span>hand-built.</span></h1>
+    <p class="lede">A home for the things I make: games and training tools that each fit in one HTML file,
+       tiny native software, and RF &amp; hardware. No fluff.</p>
+
+    <nav aria-label="Sections">
+      <a href="#games">Games</a>
+      <a href="#training">Training &amp; study</a>
+      <a href="#forge">Forge</a>
+      <a href="#hardware">RF &amp; Hardware</a>
+      <a href="#markets">Markets</a>
+    </nav>
+  </header>
+
+  <!-- ============ GAMES ============ -->
+  <section id="games">
+    <div class="sec-h"><h2>Games</h2><div class="rule"></div></div>
+    <p class="sec-note">Each one is a single HTML file: nothing to install, no network calls, works offline.
+       Play it in your browser, or grab the file from its repo and double-click it.</p>
+    <div class="grid">
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Crystal-Front/Crystal_Front.html">
+          <img src="./shots/crystal-front.jpg" width="800" height="500" loading="lazy"
+               alt="Overhead view of a four-player map with rivers, crystal fields and bases in each corner">
+        </a>
+        <div class="body">
+          <h3>Crystal Front</h3>
+          <p>A 3D real-time strategy game. Build a base, harvest crystal, and beat enemy commanders
+             that learn: each one is a small neural network that keeps training on your matches.
+             One-on-one missions or 2–4 player skirmish.</p>
+          <div class="chips"><span class="chip">3D · RTS</span><span class="chip">Desktop · mouse</span><span class="chip">962 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Crystal-Front/Crystal_Front.html">Play →</a><a href="https://github.com/KyBamboo/Crystal-Front">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html">
+          <img src="./shots/carrier-trap.jpg" width="800" height="500" loading="lazy"
+               alt="A jet trapped on the carrier's angled deck, hook in the wire">
+        </a>
+        <div class="body">
+          <h3>Carrier Trap</h3>
+          <p>Fly the ball, catch the three-wire. A moving, angled deck, a working lens, four arresting
+             wires, the burble behind the ramp, and an LSO who grades every pass.</p>
+          <div class="chips"><span class="chip">3D</span><span class="chip">Desktop · gamepad</span><span class="chip">731 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html">Play →</a><a href="https://github.com/KyBamboo/Carrier-Trap">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html">
+          <img src="./shots/tippet-bird.jpg" width="800" height="500" loading="lazy"
+               alt="A racing bird flying through a blue ring over backyard picket fences">
+        </a>
+        <div class="body">
+          <h3>Tippet Bird</h3>
+          <p>A town known for its racing birds. Pick one at the pet store, steer it with a leather
+             helmet, and race the other boys' birds through rings over backyards, down the creek and
+             off the mountain. 44 races in 10 leagues.</p>
+          <div class="chips"><span class="chip">3D</span><span class="chip">Desktop</span><span class="chip">986 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html">Play →</a><a href="https://github.com/KyBamboo/Tippet-Bird">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Vector-Lander/vector-lander.html">
+          <img src="./shots/vector-lander.jpg" width="576" height="360" loading="lazy"
+               alt="A green wireframe lunar lander over wireframe terrain">
+        </a>
+        <div class="body">
+          <h3>Vector Lander</h3>
+          <p>Put an Apollo-style lander down on a pad across seven worlds, from Luna to Titan's thick
+             air and Mars's gusts, in vector wireframe. Every pad is scored and fuel left over counts.</p>
+          <div class="chips"><span class="chip">3D</span><span class="chip">Desktop · phone</span><span class="chip">71 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Vector-Lander/vector-lander.html">Play →</a><a href="https://github.com/KyBamboo/Vector-Lander">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/SINKHOLE/Sinkhole.html">
+          <img src="./shots/sinkhole.jpg" width="800" height="500" loading="lazy"
+               alt="A stepped brick pyramid level with ladders, gold bars and red robots">
+        </a>
+        <div class="body">
+          <h3>SINKHOLE</h3>
+          <p>Dig holes, trap robots, grab every gold bar. Eight levels of brick, ladders and monkey
+             bars, robots that steal your gold, and bricks that grow back.</p>
+          <div class="chips"><span class="chip">Arcade</span><span class="chip">Desktop · phone</span><span class="chip">59 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/SINKHOLE/Sinkhole.html">Play →</a><a href="https://github.com/KyBamboo/SINKHOLE">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Updraft/Updraft.html">
+          <img src="./shots/updraft.jpg" width="800" height="500" loading="lazy"
+               alt="A paper plane gliding through the nursery past a crib and toy blocks">
+        </a>
+        <div class="body">
+          <h3>Updraft</h3>
+          <p>You're a paper plane loose in a twelve-room house. Steer left and right, ride the vents
+             and fans, touch nothing, and fly out the open window in the attic.</p>
+          <div class="chips"><span class="chip">2D</span><span class="chip">Desktop · phone</span><span class="chip">76 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Updraft/Updraft.html">Play →</a><a href="https://github.com/KyBamboo/Updraft">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/The-Paper-Route/paper-route.html">
+          <img src="./shots/paper-route.jpg" width="800" height="500" loading="lazy"
+               alt="A paperboy on a bike riding down a suburban street, and the bonus course">
+        </a>
+        <div class="body">
+          <h3>The Paper Route</h3>
+          <p>Ride one street from Monday to Sunday delivering the morning paper. Hit the mailboxes,
+             dodge the neighborhood, and finish each day on the bonus course.</p>
+          <div class="chips"><span class="chip">Arcade</span><span class="chip">Desktop · phone</span><span class="chip">99 KB</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/The-Paper-Route/paper-route.html">Play →</a><a href="https://github.com/KyBamboo/The-Paper-Route">Source</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ TRAINING & STUDY ============ -->
+  <section id="training">
+    <div class="sec-h"><h2>Training &amp; study</h2><div class="rule"></div></div>
+    <p class="sec-note">Same rules: one file, offline, runs on locked-down machines.</p>
+    <div class="grid">
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html">
+          <img src="./shots/rocket-factory.jpg" width="800" height="500" loading="lazy"
+               alt="Cutaway map of the rocket factory's rooms with the launch rail and dish beside it">
+        </a>
+        <div class="body">
+          <h3>Rocket Factory</h3>
+          <p>A click-around training game about how a sounding rocket gets built, tested, launched and
+             heard from: telemetry RF, encoders and IRIG 106, ground stations, GPS, attitude control,
+             T&amp;E and launch ops. 16 games and 50+ live labs.</p>
+          <div class="chips"><span class="chip">Telemetry</span><span class="chip">IRIG 106</span><span class="chip">Desktop · tablet · phone</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html">Open →</a><a href="https://github.com/KyBamboo/Rocket-Factory">Source</a></div>
+        </div>
+      </article>
+
+      <article class="card media">
+        <a class="shot" href="https://kybamboo.github.io/Hoist/Hoist.html">
+          <img src="./shots/hoist.jpg" width="800" height="500" loading="lazy"
+               alt="Hoist on three phones: the GROL screen, a diagram question, and the amateur screen">
+        </a>
+        <div class="body">
+          <h3>Hoist</h3>
+          <p>Flashcards and practice exams for every FCC commercial radio license and all three amateur
+             exams: 4,289 questions from the current pools, FSRS spaced repetition, and a pass chance
+             that tells you when you're ready.</p>
+          <div class="chips"><span class="chip">GROL · GMDSS · ham</span><span class="chip">Desktop · phone</span><span class="chip">Free</span></div>
+          <div class="links"><a class="go" href="https://kybamboo.github.io/Hoist/Hoist.html">Open →</a><a href="https://github.com/KyBamboo/Hoist">Source</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ FORGE ============ -->
+  <section id="forge">
+    <div class="sec-h"><h2>Forge — tiny native software</h2><div class="rule"></div></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>ToolForge</h3>
+        <p>A whole toolkit of native Windows utilities in ~250&nbsp;KB of hand-written C:
+           serial terminal, hex editor, log tailer, serial plotter, disk treemap,
+           hash tool, CSV grid, window-tiling hotkeys and more — one shell, no runtime.</p>
+        <div class="chips"><span class="chip">C</span><span class="chip">Win32</span><span class="chip">no-CRT</span></div>
+      </article>
+
+      <article class="card">
+        <h3>PixelForge</h3>
+        <p>A sub-16&nbsp;KB demoscene playground in x86 assembly — plasma, fire, tunnels,
+           rotozoom, Mandelbrot, metaballs, water and starfields, all with hand-rolled
+           fixed-point math and no FPU.</p>
+        <div class="chips"><span class="chip">FASM</span><span class="chip">assembly</span><span class="chip">graphics</span></div>
+      </article>
+
+      <article class="card">
+        <h3>MeshForge &amp; PolyForge</h3>
+        <p>3D modelers built from scratch — a software renderer with z-buffer, box-modeling,
+           parametric feature timeline, BSP booleans and fillets, plus OBJ/STL export —
+           written in assembly and lean C.</p>
+        <div class="chips"><span class="chip">3D</span><span class="chip">CAD</span><span class="chip">C / FASM</span></div>
+      </article>
+
+      <article class="card">
+        <h3>ConnectorForge</h3>
+        <p>A parts picker that generates clean multi-unit connector symbols for KiCad —
+           including a 15&nbsp;KB hand-assembled build with a flat-file catalog and
+           clipboard export.</p>
+        <div class="chips"><span class="chip">EDA</span><span class="chip">KiCad</span><span class="chip">Avalonia</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ RF & HARDWARE ============ -->
+  <section id="hardware">
+    <div class="sec-h"><h2>RF &amp; Hardware</h2><div class="rule"></div></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Doppler Chronograph</h3>
+        <p>A 24&nbsp;GHz continuous-wave radar chronograph for measuring projectile speed —
+           edge-launch Vivaldi array and SIW-horn front-end options, phased build.</p>
+        <div class="chips"><span class="chip">RF</span><span class="chip">radar</span><span class="chip">24 GHz</span></div>
+      </article>
+
+      <article class="card">
+        <h3>GPS Clock</h3>
+        <!-- TODO: add the longer description of the GPS clock build when ready -->
+        <p>A precision clock disciplined to GPS time.</p>
+        <div class="chips"><span class="chip">GPS</span><span class="chip">electronics</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Antenna &amp; EM design</h3>
+        <p>Electromagnetic simulation and antenna work in openEMS — Vivaldi arrays, SIW horns,
+           and the modeling gotchas that come with them.</p>
+        <div class="chips"><span class="chip">openEMS</span><span class="chip">antennas</span><span class="chip">simulation</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ MARKETS ============ -->
+  <section id="markets">
+    <div class="sec-h"><h2>Markets &amp; charting</h2><div class="rule"></div></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Helios</h3>
+        <p>A from-scratch market charting and pattern-recognition dashboard, built on a custom
+           SkiaSharp chart engine that runs on Windows, Linux desktop and Android tablet.
+           Research &amp; educational.</p>
+        <div class="chips"><span class="chip">.NET</span><span class="chip">Avalonia</span><span class="chip">SkiaSharp</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="row">
+      <div>Built by KyBamboo.</div>
+      <div class="right">
+        <a href="https://github.com/KyBamboo">GitHub</a>
+        <a href="mailto:CaptainKyBoy@gmail.com">get in touch</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

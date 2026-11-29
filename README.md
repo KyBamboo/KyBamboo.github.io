@@ -1,0 +1,44 @@
+# 🎋 KyBamboo.github.io
+
+**Small, fast, hand-built.**
+Source for my personal site, a home base for the things I build: games and training tools that each fit in one HTML file, tiny native software, and RF & hardware.
+
+🔗 **Live:** <https://kybamboo.github.io>
+
+## What's here
+
+| Path | What it is |
+|---|---|
+| `index.html` | The whole home page. One file, no build step, no frameworks, no external requests. |
+| `shots/` | Card screenshots, one per project (800 × 500 JPG). |
+| `Screen.html` | A small keep-the-screen-awake tool. |
+
+The page is light by default and switches to dark if the visitor's system asks for it.
+
+## The projects on the page
+
+Every project below is a single HTML file in its own repo. **Play** opens it from that repo's GitHub Pages site. **Source** is the repo.
+
+| Project | What it is | |
+|---|---|---|
+| 💎 Crystal Front | 3D real-time strategy with enemy commanders that learn from your matches | [Play](https://kybamboo.github.io/Crystal-Front/Crystal_Front.html) · [Source](https://github.com/KyBamboo/Crystal-Front) |
+| 🛬 Carrier Trap | 3D carrier landing: fly the ball, catch the wire, get graded by the LSO | [Play](https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html) · [Source](https://github.com/KyBamboo/Carrier-Trap) |
+| 🐦 Tippet Bird | 3D bird racing through rings across a small town | [Play](https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html) · [Source](https://github.com/KyBamboo/Tippet-Bird) |
+| 🚀 Vector Lander | Land an Apollo-style lander on seven worlds, in vector wireframe | [Play](https://kybamboo.github.io/Vector-Lander/vector-lander.html) · [Source](https://github.com/KyBamboo/Vector-Lander) |
+| ⛏️ SINKHOLE | Dig holes, trap robots, grab every gold bar | [Play](https://kybamboo.github.io/SINKHOLE/Sinkhole.html) · [Source](https://github.com/KyBamboo/SINKHOLE) |
+| ✈️ Updraft | A paper plane gliding through a twelve-room house | [Play](https://kybamboo.github.io/Updraft/Updraft.html) · [Source](https://github.com/KyBamboo/Updraft) |
+| 📰 The Paper Route | Deliver the morning paper on one street, Monday to Sunday | [Play](https://kybamboo.github.io/The-Paper-Route/paper-route.html) · [Source](https://github.com/KyBamboo/The-Paper-Route) |
+| 🏭 Rocket Factory | Training game: how a sounding rocket is built, tested, launched and heard from | [Open](https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html) · [Source](https://github.com/KyBamboo/Rocket-Factory) |
+| 📻 Hoist | Flashcards and practice exams for FCC commercial and amateur radio licenses | [Open](https://kybamboo.github.io/Hoist/Hoist.html) · [Source](https://github.com/KyBamboo/Hoist) |
+
+## Adding a project
+
+1. **Turn on Pages in the project's repo.** Settings → Pages → Deploy from a branch → `main` / `(root)` → Save. Its Play link is then `https://kybamboo.github.io/<Repo-Name>/<File>.html`. Match the repo name's capitalization exactly.
+2. **Add a screenshot** to `shots/`: 16:10, 800 × 500, JPG, under about 70 KB.
+3. **Copy a card** in `index.html` (any `<article class="card media">` block), then change the image, title, text, chips and both links.
+
+Cards without a screenshot (the Forge, RF & Hardware and Markets sections) use a plain `<article class="card">`.
+
+## Contact
+
+[CaptainKyBoy@gmail.com](mailto:CaptainKyBoy@gmail.com)
