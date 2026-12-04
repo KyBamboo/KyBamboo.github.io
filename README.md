@@ -11,7 +11,6 @@ Source for my personal site, a home base for the things I build: games and train
 |---|---|
 | `index.html` | The whole home page. One file, no build step, no frameworks, no external requests. |
 | `shots/` | Card screenshots, one per project (800 × 500 JPG). |
-| `Screen.html` | A small keep-the-screen-awake tool. |
 
 The page is light by default and switches to dark if the visitor's system asks for it.
 
@@ -22,6 +21,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 | Project | What it is | |
 |---|---|---|
 | 💎 Crystal Front | 3D real-time strategy with enemy commanders that learn from your matches | [Play](https://kybamboo.github.io/Crystal-Front/Crystal_Front.html) · [Source](https://github.com/KyBamboo/Crystal-Front) |
+| 🪂 JUMPMASTER | Behind-the-lines airborne commando: jump, hit the objective, make the exfil | [Play](https://kybamboo.github.io/JUMPMASTER/jumpmaster.html) · [Source](https://github.com/KyBamboo/JUMPMASTER) |
 | 🛬 Carrier Trap | 3D carrier landing: fly the ball, catch the wire, get graded by the LSO | [Play](https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html) · [Source](https://github.com/KyBamboo/Carrier-Trap) |
 | 🐦 Tippet Bird | 3D bird racing through rings across a small town | [Play](https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html) · [Source](https://github.com/KyBamboo/Tippet-Bird) |
 | 🚀 Vector Lander | Land an Apollo-style lander on seven worlds, in vector wireframe | [Play](https://kybamboo.github.io/Vector-Lander/vector-lander.html) · [Source](https://github.com/KyBamboo/Vector-Lander) |
