@@ -28,8 +28,15 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 | ⛏️ SINKHOLE | Dig holes, trap robots, grab every gold bar | [Play](https://kybamboo.github.io/SINKHOLE/Sinkhole.html) · [Source](https://github.com/KyBamboo/SINKHOLE) |
 | ✈️ Updraft | A paper plane gliding through a twelve-room house | [Play](https://kybamboo.github.io/Updraft/Updraft.html) · [Source](https://github.com/KyBamboo/Updraft) |
 | 📰 The Paper Route | Deliver the morning paper on one street, Monday to Sunday | [Play](https://kybamboo.github.io/The-Paper-Route/paper-route.html) · [Source](https://github.com/KyBamboo/The-Paper-Route) |
+| 🧮 CalcBoy | 123 engineering calculators in one file: RF, telemetry, antennas, power, digital and flight | [Open](https://kybamboo.github.io/CalcBoy/calcboy.html) · [Source](https://github.com/KyBamboo/CalcBoy) |
 | 🏭 Rocket Factory | Training game: how a sounding rocket is built, tested, launched and heard from | [Open](https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html) · [Source](https://github.com/KyBamboo/Rocket-Factory) |
 | 📻 Hoist | Flashcards and practice exams for FCC commercial and amateur radio licenses | [Open](https://kybamboo.github.io/Hoist/Hoist.html) · [Source](https://github.com/KyBamboo/Hoist) |
+
+## Native software
+
+| Project | What it is | |
+|---|---|---|
+| 🎬 GVG Player | Windows video, music and picture player in C, with its own decoders; one ~6 MB `gvg.exe`, no C runtime | [Source](https://github.com/KyBamboo/GVG-Video-Player) |
 
 ## Adding a project
 
@@ -37,7 +44,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 2. **Add a screenshot** to `shots/`: 16:10, 800 × 500, JPG, under about 70 KB.
 3. **Copy a card** in `index.html` (any `<article class="card media">` block), then change the image, title, text, chips and both links.
 
-Cards without a screenshot (the Forge, RF & Hardware and Markets sections) use a plain `<article class="card">`.
+Cards without a screenshot (the Forge, RF & Hardware and Markets sections) use a plain `<article class="card">`. A wide card with the screenshot on the left, like GVG Player's, is `<article class="card media feature">`.
 
 ## Contact
 
