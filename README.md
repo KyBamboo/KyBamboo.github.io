@@ -1,7 +1,7 @@
 # 🎋 KyBamboo.github.io
 
 **Small, fast, hand-built.**
-Source for my personal site, a home base for the things I build: games and training tools that each fit in one HTML file, tiny native software, and RF & hardware.
+Source for my personal site, a home base for the things I build: free CAD in your browser, games and tools that each fit in one HTML file, native Windows software, and RF & hardware.
 
 🔗 **Live:** <https://kybamboo.github.io>
 
@@ -14,6 +14,12 @@ Source for my personal site, a home base for the things I build: games and train
 
 The page is light by default and switches to dark if the visitor's system asks for it.
 
+## CAD
+
+| Project | What it is | |
+|---|---|---|
+| 📐 TarazedCad | Free and easy 3D CAD that runs in your browser: nothing to install, no account, open source | [Open](https://tarazedcad.com/) · [GitHub](https://github.com/KyBamboo/TarazedCad-Web) |
+
 ## The projects on the page
 
 Every project below is a single HTML file in its own repo. **Play** opens it from that repo's GitHub Pages site. **Source** is the repo.
@@ -22,6 +28,9 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 |---|---|---|
 | 💎 Crystal Front | 3D real-time strategy with enemy commanders that learn from your matches | [Play](https://kybamboo.github.io/Crystal-Front/) · [Source](https://github.com/KyBamboo/Crystal-Front) |
 | 🪂 JUMPMASTER | Behind-the-lines airborne commando: jump, hit the objective, make the exfil | [Play](https://kybamboo.github.io/JUMPMASTER/) · [Source](https://github.com/KyBamboo/JUMPMASTER) |
+| 🐱 Grinder | A cat in a 1917 biplane grinds Catville's evil birds into feather dust, propeller first | [Play](https://kybamboo.github.io/Grinder/) · [Source](https://github.com/KyBamboo/Grinder) |
+| ♚ Six Kings | Chess for two to six players on one board; every seat a person or an AI | [Play](https://kybamboo.github.io/SixKings/) · [Source](https://github.com/KyBamboo/SixKings) |
+| 🚩 FLAGFALL | Hidden-rank strategy: every piece is a secret until it fights | [Play](https://kybamboo.github.io/FLAGFALL/) · [Source](https://github.com/KyBamboo/FLAGFALL) |
 | 🛬 Carrier Trap | 3D carrier landing: fly the ball, catch the wire, get graded by the LSO | [Play](https://kybamboo.github.io/Carrier-Trap/) · [Source](https://github.com/KyBamboo/Carrier-Trap) |
 | 🐦 Tippet Bird | 3D bird racing through rings across a small town | [Play](https://kybamboo.github.io/Tippet-Bird/) · [Source](https://github.com/KyBamboo/Tippet-Bird) |
 | 🚀 Vector Lander | Land an Apollo-style lander on seven worlds, in vector wireframe | [Play](https://kybamboo.github.io/Vector-Lander/) · [Source](https://github.com/KyBamboo/Vector-Lander) |
@@ -29,14 +38,17 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 | ✈️ Updraft | A paper plane gliding through a twelve-room house | [Play](https://kybamboo.github.io/Updraft/) · [Source](https://github.com/KyBamboo/Updraft) |
 | 📰 The Paper Route | Deliver the morning paper on one street, Monday to Sunday | [Play](https://kybamboo.github.io/The-Paper-Route/) · [Source](https://github.com/KyBamboo/The-Paper-Route) |
 | 🧮 CalcBoy | 123 engineering calculators in one file: RF, telemetry, antennas, power, digital and flight | [Open](https://kybamboo.github.io/CalcBoy/calcboy.html) · [Source](https://github.com/KyBamboo/CalcBoy) |
+| 📡 IRIG Ch. 4 Matrix Editor | Builds an IRIG 106 Chapter 4 PCM matrix from symbols and sample rates, wasting the least bit rate | [Open](https://kybamboo.github.io/IRIG-Ch4-Matrix-Editor/) · [Source](https://github.com/KyBamboo/IRIG-Ch4-Matrix-Editor) |
 | 🏭 Rocket Factory | Training game: how a sounding rocket is built, tested, launched and heard from | [Open](https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html) · [Source](https://github.com/KyBamboo/Rocket-Factory) |
 | 📻 Hoist | Flashcards and practice exams for FCC commercial and amateur radio licenses | [Open](https://kybamboo.github.io/Hoist/Hoist.html) · [Source](https://github.com/KyBamboo/Hoist) |
+| 📈 Helios | Stock charts with 13 studies and 251 moving averages; bring a free data key or your own Yahoo relay | [Open](https://kybamboo.github.io/Helios-Web/) · [Source](https://github.com/KyBamboo/Helios-Web) |
 
 ## Native software
 
 | Project | What it is | |
 |---|---|---|
-| 🎬 GVG Player | Windows video, music and picture player in C, with its own decoders; one ~6 MB `gvg.exe`, no C runtime | [Source](https://github.com/KyBamboo/GVG-Video-Player) |
+| 🎬 GVG Player | Windows video, music, picture and 3D model player in C, with its own decoders; one ~7 MB `gvg.exe`, no C runtime | [Source](https://github.com/KyBamboo/GVG-Video-Player) |
+| ⏺️ ApexRec | Windows screen and audio recorder in one managed exe, on its own C# encoders ([ApexCodec](https://github.com/KyBamboo/ApexCodec)) | [Source](https://github.com/KyBamboo/ApexRec) |
 
 ## Adding a project
 
@@ -44,7 +56,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 2. **Add a screenshot** to `shots/`: 16:10, 800 × 500, JPG, under about 70 KB.
 3. **Copy a card** in `index.html` (any `<article class="card media">` block), then change the image, title, text, chips and both links.
 
-Cards without a screenshot (the Forge, RF & Hardware and Markets sections) use a plain `<article class="card">`. A wide card with the screenshot on the left, like GVG Player's, is `<article class="card media feature">`.
+Cards without a screenshot (the Forge and RF & Hardware sections) use a plain `<article class="card">`. A wide card with the screenshot on the left, like TarazedCad's or GVG Player's, is `<article class="card media feature">`.
 
 ## Contact
 
