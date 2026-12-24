@@ -26,6 +26,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 
 | Project | What it is | |
 |---|---|---|
+| 🚀 Shuttle-64 | Fly the shuttle home, hit the runway flat out, and see how far the wreckage goes | [Play](https://kybamboo.github.io/Shuttle-64/) · [Source](https://github.com/KyBamboo/Shuttle-64) |
 | 💎 Crystal Front | 3D real-time strategy with enemy commanders that learn from your matches | [Play](https://kybamboo.github.io/Crystal-Front/) · [Source](https://github.com/KyBamboo/Crystal-Front) |
 | 🪂 JUMPMASTER | Behind-the-lines airborne commando: jump, hit the objective, make the exfil | [Play](https://kybamboo.github.io/JUMPMASTER/) · [Source](https://github.com/KyBamboo/JUMPMASTER) |
 | 🐱 Grinder | A cat in a 1917 biplane grinds Catville's evil birds into feather dust, propeller first | [Play](https://kybamboo.github.io/Grinder/) · [Source](https://github.com/KyBamboo/Grinder) |
@@ -33,7 +34,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 | 🚩 FLAGFALL | Hidden-rank strategy: every piece is a secret until it fights | [Play](https://kybamboo.github.io/FLAGFALL/) · [Source](https://github.com/KyBamboo/FLAGFALL) |
 | 🛬 Carrier Trap | 3D carrier landing: fly the ball, catch the wire, get graded by the LSO | [Play](https://kybamboo.github.io/Carrier-Trap/) · [Source](https://github.com/KyBamboo/Carrier-Trap) |
 | 🐦 Tippet Bird | 3D bird racing through rings across a small town | [Play](https://kybamboo.github.io/Tippet-Bird/) · [Source](https://github.com/KyBamboo/Tippet-Bird) |
-| 🚀 Vector Lander | Land an Apollo-style lander on seven worlds, in vector wireframe | [Play](https://kybamboo.github.io/Vector-Lander/) · [Source](https://github.com/KyBamboo/Vector-Lander) |
+| 🛰️ Vector Lander | Land an Apollo-style lander on seven worlds, in vector wireframe | [Play](https://kybamboo.github.io/Vector-Lander/) · [Source](https://github.com/KyBamboo/Vector-Lander) |
 | ⛏️ SINKHOLE | Dig holes, trap robots, grab every gold bar | [Play](https://kybamboo.github.io/SINKHOLE/) · [Source](https://github.com/KyBamboo/SINKHOLE) |
 | ✈️ Updraft | A paper plane gliding through a twelve-room house | [Play](https://kybamboo.github.io/Updraft/) · [Source](https://github.com/KyBamboo/Updraft) |
 | 📰 The Paper Route | Deliver the morning paper on one street, Monday to Sunday | [Play](https://kybamboo.github.io/The-Paper-Route/) · [Source](https://github.com/KyBamboo/The-Paper-Route) |
