@@ -18,7 +18,7 @@ The page is light by default and switches to dark if the visitor's system asks f
 
 | Project | What it is | |
 |---|---|---|
-| 📐 TarazedCad | Free and easy 3D CAD that runs in your browser: nothing to install, no account, open source | [Open](https://tarazedcad.com/) · [GitHub](https://github.com/KyBamboo/TarazedCad-Web) |
+| 📐 TarazedCad | Free and easy parametric 3D CAD on its own kernel: in your browser with nothing to install, or as a Windows program | [Open](https://tarazedcad.com/) · [Download](https://github.com/KyBamboo/TarazedCad/releases/latest) · [Source](https://github.com/KyBamboo/TarazedCad) |
 
 ## The projects on the page
 
@@ -39,6 +39,7 @@ Every project below is a single HTML file in its own repo. **Play** opens it fro
 | 📰 The Paper Route | Deliver the morning paper on one street, Monday to Sunday | [Play](https://kybamboo.github.io/The-Paper-Route/) · [Source](https://github.com/KyBamboo/The-Paper-Route) |
 | 🧮 CalcBoy | 123 engineering calculators in one file: RF, telemetry, antennas, power, digital and flight | [Open](https://kybamboo.github.io/CalcBoy/calcboy.html) · [Source](https://github.com/KyBamboo/CalcBoy) |
 | 📡 IRIG Ch. 4 Matrix Editor | Builds an IRIG 106 Chapter 4 PCM matrix from symbols and sample rates, wasting the least bit rate | [Open](https://kybamboo.github.io/IRIG-Ch4-Matrix-Editor/) · [Source](https://github.com/KyBamboo/IRIG-Ch4-Matrix-Editor) |
+| 🔌 Null Modem | Serial terminal that also sends files and folders over the same cable, every byte checked | [Open](https://kybamboo.github.io/Null-Modem/) · [Source](https://github.com/KyBamboo/Null-Modem) |
 | 🏭 Rocket Factory | Training game: how a sounding rocket is built, tested, launched and heard from | [Open](https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html) · [Source](https://github.com/KyBamboo/Rocket-Factory) |
 | 📻 Hoist | Flashcards and practice exams for FCC commercial and amateur radio licenses | [Open](https://kybamboo.github.io/Hoist/Hoist.html) · [Source](https://github.com/KyBamboo/Hoist) |
 | 📈 Helios | Stock charts with 13 studies and 251 moving averages; bring a free data key or your own Yahoo relay | [Open](https://kybamboo.github.io/Helios-Web/) · [Source](https://github.com/KyBamboo/Helios-Web) |
